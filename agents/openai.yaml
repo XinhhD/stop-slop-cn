@@ -1,0 +1,7 @@
+interface:
+  display_name: "中文去水文"
+  short_description: "中文去 AI 味、去空话和模板腔"
+  default_prompt: "使用 $stop-slop-cn 审稿并改写这段中文，让它更具体、更像人写、更有技术可信度。"
+
+policy:
+  allow_implicit_invocation: true
